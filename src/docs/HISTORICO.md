@@ -5,6 +5,13 @@
 
 ---
 
+### [2026-12-01] - Blindagem do `.gitignore` para Pastas de Agentes
+
+- **Contexto e Execução:**
+  Adicionadas as entradas `/.agent/` e `/.agents/` ao `.gitignore` (complementando `/.claude/`, já ignorado) para impedir o versionamento acidental de pastas locais de agentes de IA, preservando a worktree ativa em `.claude/worktrees/`.
+
+---
+
 ### [2026-11-24] - Ordem Appx/DISM, Remoção do OneDrive sob Outra Conta e Diagnóstico WinGet (v15.1.4)
 
 - **Contexto e Motivação:**

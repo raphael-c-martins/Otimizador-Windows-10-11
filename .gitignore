@@ -16,7 +16,9 @@
 *.sqlite
 *.sqlite3
 
-# Worktrees locais do agente
+# Worktrees e pastas locais de agentes
+/.agent/
+/.agents/
 /.claude/
 
 # Ignore build artifacts and compiled binaries (mantem apenas o executavel principal na raiz)
